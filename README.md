@@ -1,16 +1,15 @@
 # 《Better Image filter for Pansharpening》
 
-## REG_P
+## 1.REG_P
 
 ```bash
 python BIF_reg_p_ani_g.py
 ```
-
 ```bash
 python standard_RR_test_ani_gaussian.py
 ```
 
-## REG_M
+## 2.REG_M
 
 ```bash
 python BIF_reg_m_ani_g.py
@@ -19,7 +18,11 @@ python BIF_reg_m_ani_g.py
 python standard_FR_test_ani_gaussian.py
 ```
 
-## Environment
+## 3.Data
+
+Download the datasets from https://pan.baidu.com/s/1ygWfQVK9QTS-o2ktr0YzZA?pwd=eruh, and unzip them to "./data/".
+
+## 4.Environment
 
 ```text
 Python 3.10.20
