@@ -1,6 +1,5 @@
 # -*- coding: utf-8 -*-
 """
-Created on Wed Dec 18 09:56:35 2019
 
 @author: gaj
 """
