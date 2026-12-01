@@ -1,4 +1,4 @@
-# 《Better Image filter for Pansharpening》
+# 《Better Image Filter for Pansharpening》
 
 ## 1.REG_P
 
