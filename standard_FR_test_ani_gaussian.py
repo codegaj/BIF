@@ -5,12 +5,6 @@ Created on Wed May 18 16:21:07 2022
 
 @author: ubuntu
 
-PyTorch version of standard_FR_test_ani_gaussian.py (QB only).
-
-The original FR test used FusionNet; this version uses PNN (the only fusion
-method ported here). It performs full-resolution fusion on the PAN grid:
-input = registered MSI (reg_msi) + original PAN (ori_pan), output at the
-PAN resolution (9560x9560 for QB).
 """
 
 import os
