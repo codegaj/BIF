@@ -274,7 +274,6 @@ for i in range(epoch):
         tl.append(l)
 
         if i==0 and j==0:
-#            print('yes', tl)
             epoch_loss.append(l)
             epoch_n.append(i)
 
